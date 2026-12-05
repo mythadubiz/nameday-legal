@@ -79,14 +79,14 @@
         <img src="icon.png" alt="NameDay app icon">
         <h1>NameDay</h1>
         <p class="tag">Baby-name finder &amp; baby-prediction game</p>
-        <div class="sub">Privacy Policy · Last updated: 2 October 2026</div>
+        <div class="sub">Privacy Policy · Last updated: 5 December 2026</div>
     </div>
 
     <div class="container">
         <div class="card">
             <h2><span class="dot"></span>Overview</h2>
             <p class="lead">NameDay helps expecting parents find the perfect name together and invites family and friends to guess the big day — all while keeping your family's moments private.</p>
-            <p>NameDay has <strong>no accounts to create</strong> and <strong>no advertising</strong>, and it does not track you. The names you browse and shortlist stay on your device. A shared prediction challenge is stored with Apple's iCloud / CloudKit and is visible only to the people the host lets in. Anonymous usage statistics are <strong>off unless you switch them on</strong> (see <a href="#analytics">Anonymous Usage Statistics</a>).</p>
+            <p>NameDay has <strong>no accounts to create</strong> and <strong>no advertising</strong>, and it does not track you. The names you browse and shortlist stay on your device. A shared prediction challenge is stored with Apple's iCloud / CloudKit and is visible only to the people the host lets in. Anonymous usage statistics and crash reports are <strong>off unless you switch them on</strong> (see <a href="#analytics">Anonymous Usage Statistics</a>).</p>
         </div>
 
         <div class="card">
@@ -113,13 +113,14 @@
         </div>
 
         <div class="card" id="analytics">
-            <h2><span class="dot"></span>Anonymous Usage Statistics (optional)</h2>
+            <h2><span class="dot"></span>Anonymous Usage Statistics &amp; Crash Reports (optional)</h2>
             <p>After the welcome tour, NameDay asks whether you would like to help improve the app with anonymous usage statistics. <strong>Nothing is sent unless you accept</strong>, and you can change your mind any time in <strong>Settings → Anonymous statistics</strong>.</p>
             <ul>
-                <li><strong>What is measured</strong>: which screens are opened, which features are used (for example adding a name to the shortlist, creating or joining a challenge), whether the premium screen was shown, and whether a purchase succeeded — plus basic technical data such as app version, device model, OS version, language and country.</li>
+                <li><strong>What is measured</strong>: which screens are opened, which features are used (for example adding a name to the shortlist, creating or joining a challenge), whether the premium screen was shown, whether an action (such as sending a guess) succeeded or failed and how long it took, and whether a purchase succeeded or failed (with a technical error code) — plus basic technical data such as app version, device model, OS version, language and country.</li>
+                <li><strong>Crash reports</strong>: if you accept, the app also sends anonymous crash and error reports (the technical state of the app when it crashed or hit an error: stack trace, app version, device model, OS version) so we can fix bugs. They contain none of your content.</li>
                 <li><strong>What is never sent</strong>: the names you browse or shortlist, your guesses, chat messages, photos, your name, or anything that identifies you. No advertising identifier (IDFA) is used and the app never asks for tracking permission, because it does not track you: it does not link this data with data from other companies' apps or websites for advertising, and does not share it with data brokers. The app ships without the advertising-identifier components of the analytics SDK.</li>
                 <li><strong>How long it is kept</strong>: event-level statistics are retained by Google Firebase for at most <strong>14 months</strong>; only aggregated, non-identifying reports are kept beyond that. Switching the setting off stops all sending immediately.</li>
-                <li><strong>Provider</strong>: <strong>Google Firebase Analytics</strong>, on Google's servers, under <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google's privacy terms</a>. The data is used only for aggregated statistics about NameDay and is not shared with advertisers.</li>
+                <li><strong>Provider</strong>: <strong>Google Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong>, on Google's servers, under <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google's privacy terms</a>. Crash reports are kept for at most 90 days. The data is used only for statistics and bug fixing about NameDay and is not shared with advertisers.</li>
             </ul>
         </div>
 
@@ -141,7 +142,7 @@
 
         <div class="card">
             <h2><span class="dot"></span>Third Parties</h2>
-            <p>NameDay contains no advertising SDKs and no cross-app tracking libraries. The external parties involved are <strong>Apple</strong> — in-app purchases (StoreKit) and iCloud / CloudKit for shared challenges — and <strong>Google Firebase</strong>, <strong>only if you opted in</strong> to anonymous usage statistics.</p>
+            <p>NameDay contains no advertising SDKs and no cross-app tracking libraries. The external parties involved are <strong>Apple</strong> — in-app purchases (StoreKit) and iCloud / CloudKit for shared challenges — and <strong>Google Firebase</strong>, <strong>only if you opted in</strong> to anonymous usage statistics and crash reports.</p>
         </div>
 
         <div class="card">
